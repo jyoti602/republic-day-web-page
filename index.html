@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeYogi Project</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <title>मेरा भारत, मेरा संविधान</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="hero-text">
+    <h1>मेरा भारत, मेरा संविधान</h1>
+
+  </div>
+  <div class="hero-image">
+    <img src="https://media.istockphoto.com/id/1458743228/vector/26th-january-republic-day-of-india-celebration-concept-vector-illustration.jpg?s=612x612&w=0&k=20&c=WDKL9cMMSWhc7HSmO2cWY3oRYhwPlTNPOplQEa8LmeE=" alt="Tiger carrying Indian Flag">
+  </div>
+</header>
+
+<nav>
+  <a href="#meaning">गणतंत्र दिवस</a>
+  <a href="#right">मौलिक अधिकार</a>
+  <a href="#duty">जिम्मेदारी</a>
+  <a href="#ecard">ई-कार्ड</a>
+  <a href="#about">मेरे बारे में</a>
+</nav>
+
+
+<div style="text-align:center; margin-top:50px;">
+  <button id="showFlagBtn">🎉 गणतंत्र दिवस का उत्सव मनाएँ </button>
+</div>
+  
+<div class="marquee-container">
+  <h1 class="marquee-heading">
+    77वें गणतंत्र दिवस समारोह की – हार्दिक शुभकामनाएँ 🎉
+  </h1>
+</div>
+
+  
+<div class="flag-wrapper hidden">
+  <div class="pole"></div>
+  <div class="flag">
+    <div class="saffron"></div>
+    <div class="white">
+      <div class="ashoka-wheel"></div>
+    </div>
+    <div class="green"></div>
+  </div>
+  <div class="flowers"></div>
+</div>
+
+
+<section id="meaning" class="content">
+  <h2>गणतंत्र दिवस का महत्व</h2>
+  <div class="two-col">
+    <p>
+    गणतंत्र दिवस केवल एक तिथि नहीं, बल्कि भारत की आत्मा का उत्सव है।
+1950 में अपनाया गया संविधान हमें समानता, स्वतंत्रता और न्याय का अधिकार देता है।
+यह दिन हमें सिखाता है कि सच्ची आज़ादी अधिकारों के साथ कर्तव्यों में भी निहित है।
+लोकतंत्र की शक्ति जागरूक नागरिकों से ही मजबूत होती है।
+आइए, हम संविधान के मूल्यों को अपनाकर भारत को और महान बनाएँ।
+
+    </p>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMsaEBaPdWqsYrfpqRSK3pLN3qa0d_PA_RGg&s" alt="Republic Day Image">
+  </div>
+</section>
+
+<section id="right" class="content">
+  <h2>मौलिक अधिकार – समानता</h2>
+  <div class="two-col reverse">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSc-csUVDIQp6kna0TMCLfHbl4g834m3Y4hg&s" alt="Equality Image">
+    <p>
+     समानता का अधिकार यह सुनिश्चित करता है कि हम सभी कानून की दृष्टि में समान हैं।
+किसी भी नागरिक के साथ जाति, धर्म या लिंग के आधार पर भेदभाव नहीं किया जा सकता।
+हर व्यक्ति को सम्मान के साथ जीने का समान अधिकार प्राप्त है।
+समान अवसर ही एक न्यायपूर्ण और सशक्त समाज की नींव होते हैं।
+यही समानता हमारे लोकतंत्र की सबसे बड़ी शक्ति है।
+
+    </p>
+  </div>
+</section>
+
+<section id="duty" class="content">
+  <h2>एक जिम्मेदार नागरिक</h2>
+  <div class="two-col">
+    <p>
+      एक जिम्मेदार नागरिक का कर्तव्य है कि वह संविधान का सम्मान करे और ईमानदारी से कानूनों का पालन करे।
+      जिम्मेदार नागरिक देश के विकास में योगदान देते हैं और समाज में शांति व सद्भाव बनाए रखते हैं।
+    </p>
+    <img src="https://www.bhaskarhindi.com/h-upload/2026/01/12/1485405-youth.webp">
+  </div>
+</section>
+
+<section id="ecard" class="ecard">
+  <h2>डिजिटल गणतंत्र दिवस ई-कार्ड</h2>
+  <blockquote>
+    "संविधान केवल वकीलों का दस्तावेज़ नहीं है, यह जीवन का माध्यम है।" – डॉ. अंबेडकर
+  </blockquote>
+  <input type="text" id="username" placeholder="अपना नाम लिखें">
+  <button onclick="generateWish()">बटन दबाएं</button>
+  <h3 id="wish"></h3>
+</section>
+
+<section id="about" class="content about-me">
+  <h2>मेरे बारे में</h2>
+  <div class="about-card">
+     <p><strong class="label">नाम:</strong> <span class="value">ज्योति</span></p>
+    <p><strong class="label">कोर्स:</strong> <span class="value">डिप्लोमा इन कंप्यूटर साइंस</span></p>
+    <p><span class="label">महाविद्यालय:</span> <span class="value">राजकीय पॉलिटेक्निक, अल्मोड़ा</span></p>
+
+    <p><strong class="label">जिला:</strong> <span class="value">अल्मोड़ा</span></p>
+   <p><span class="label">उम्र:</span> <span class="value">19 वर्ष</span></p>
+
+    <p>
+      मैं एक छात्रा हूँ जिसे तकनीक सीखने और कोडिंग कौशल को रचनात्मक तरीके से इस्तेमाल करने का बहुत शौक है। 
+      यह प्रोजेक्ट मेरा एक छोटा सा प्रयास है, ताकि हम गणतंत्र दिवस को डिजिटल रूप में उत्सव के साथ मना सकें।
+    </p>
+  </div>
+</section>
+
+<footer>
+  <p class="fotter">गणतंत्र दिवस 2026 | डिजिटल इंडिया ❤️</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+                                   
+    <script src="script.js"></script>
+  </body>
+</html>
